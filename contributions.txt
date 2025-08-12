@@ -1,0 +1,1 @@
+Jocelain et Loic: lecture de fichier, comptage des mots, filtrage des stopwords, export CSV, test et structuration.
